@@ -1,0 +1,13 @@
+# Day 1 Summary
+
+## What I Learned
+- IAM basics (AuthN, AuthZ, RBAC, ABAC, MFA, Lifecycle)
+- Python basics: print, variables, strings
+
+## What I Did
+- Wrote first Python scripts
+- Created IAM user role script
+- Set up GitHub repo for 60-day plan
+
+## Key Takeaway
+IAM + Python skills will combine to build security automation tools.

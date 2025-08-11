@@ -1,0 +1,77 @@
+# Day 1 — IAM Fundamentals
+
+## 1. What is IAM?
+Identity and Access Management (IAM) is the process of ensuring that the right individuals have the right access to the right resources at the right time.
+
+IAM covers:
+- **Who** a person is (Identity)
+- **What** they can do (Access)
+- **How** they prove it (Authentication)
+- **When & where** they can act (Policies)
+
+---
+
+## 2. Authentication vs Authorization
+- **Authentication (AuthN)** → Verifying who a user is.  
+  Example: Logging in with username and password.
+- **Authorization (AuthZ)** → Determining what a user is allowed to do.  
+  Example: Being able to view files but not delete them.
+
+**Analogy:**  
+- AuthN = The bouncer checks your ID to confirm you are on the guest list.  
+- AuthZ = The bouncer decides which sections of the club you can enter.
+
+---
+
+## 3. IAM Models
+### a) RBAC — Role-Based Access Control
+- Permissions are grouped into **roles**.
+- Users are assigned roles.
+- Example:  
+  - Role: HR Manager → Can view & edit employee records  
+  - Role: Intern → Can only view records
+
+### b) ABAC — Attribute-Based Access Control
+- Access is based on **attributes** like:
+  - User attributes (department, job title)
+  - Resource attributes (sensitivity level)
+  - Environment (location, time)
+- Example: Finance staff can view payroll data only from office network during work hours.
+
+### c) PBAC — Policy-Based Access Control
+- Access decisions are made by policies written in a specific language (e.g., AWS IAM JSON).
+- Example: Allow S3 bucket access if:
+  - User is in the Sales group
+  - Request comes from HQ IP range
+
+---
+
+## 4. Multi-Factor Authentication (MFA)
+MFA requires two or more independent factors:
+1. **Something you know** → Password or PIN
+2. **Something you have** → Phone OTP or smart card
+3. **Something you are** → Biometric like fingerprint or face scan
+
+**Example:** Logging in with a password (factor 1) + OTP from a mobile app (factor 2).
+
+---
+
+## 5. IAM Lifecycle (JML Process)
+- **Joiner** → New hire: Create account, assign default access
+- **Mover** → Role change: Update access automatically
+- **Leaver** → Employee exit: Revoke all access immediately
+
+---
+
+## 6. Best Practices for IAM
+- Enforce MFA for all accounts.
+- Follow the **Principle of Least Privilege (PoLP)** — give only the access needed.
+- Automate provisioning and deprovisioning.
+- Review access regularly.
+- Integrate IAM with HR systems for real-time updates.
+
+---
+
+## Key Takeaway
+IAM is the foundation of an organization’s security.  
+It ensures only the right people get the right access, and that access is revoked the moment it’s no longer needed.
